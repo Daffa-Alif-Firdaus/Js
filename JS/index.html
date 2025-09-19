@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menghitung Luas Bangun Datar</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .result {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hasil Perhitungan Luas Bangun Datar dengan JavaScript</h1>
+
+    <script>
+        // ---------------------------------------------------
+        // 1. Menghitung Luas Persegi Panjang
+        // ---------------------------------------------------
+
+        // Deklarasi variabel untuk panjang dan lebar.
+        // Anda bisa mengubah nilai ini sesuai kebutuhan.
+        let panjang = 20;
+        let lebar = 10;
+
+        // Operator perkalian (*) digunakan untuk menghitung luas.
+        // Rumus: Luas = panjang * lebar
+        let luasPersegiPanjang = panjang * lebar;
+
+        // Menampilkan hasil perhitungan ke dalam dokumen HTML.
+        document.write(
+            '<div class="result">' +
+            '<h2>Luas Persegi Panjang</h2>' +
+            '<p>Panjang: ' + panjang + '</p>' +
+            '<p>Lebar: ' + lebar + '</p>' +
+            '<h3>Hasil: ' + luasPersegiPanjang + '</h3>' +
+            '</div>'
+        );
+
+
+        // ---------------------------------------------------
+        // 2. Menghitung Luas Bujur Sangkar (Persegi)
+        // ---------------------------------------------------
+
+        // Deklarasi variabel untuk sisi bujur sangkar.
+        // Nilainya bisa diubah.
+        let sisi = 15;
+
+        // Menghitung luas dengan mengalikan sisi dengan sisi.
+        // Rumus: Luas = sisi * sisi
+        let luasBujurSangkar = sisi * sisi;
+
+        // Menampilkan hasilnya ke dokumen HTML.
+        document.write(
+            '<div class="result">' +
+            '<h2>Luas Bujur Sangkar</h2>' +
+            '<p>Sisi: ' + sisi + '</p>' +
+            '<h3>Hasil: ' + luasBujurSangkar + '</h3>' +
+            '</div>'
+        );
+
+
+        // ---------------------------------------------------
+        // 3. Menghitung Luas Segitiga
+        // ---------------------------------------------------
+
+        // Deklarasi variabel untuk alas dan tinggi segitiga.
+        let alas = 25;
+        let tinggi = 12;
+
+        // Menghitung luas segitiga menggunakan operator perkalian.
+        // Rumus: Luas = 0.5 * alas * tinggi
+        let luasSegitiga = 0.5 * alas * tinggi;
+
+        // Menampilkan hasilnya ke dokumen HTML.
+        document.write(
+            '<div class="result">' +
+            '<h2>Luas Segitiga</h2>' +
+            '<p>Alas: ' + alas + '</p>' +
+            '<p>Tinggi: ' + tinggi + '</p>' +
+            '<h3>Hasil: ' + luasSegitiga + '</h3>' +
+            '</div>'
+        );
+    </script>
+
+</body>
+</html>
