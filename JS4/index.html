@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Produk</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 40px auto; }
+        .container { border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+        h1, h2 { color: #333; }
+        input { width: 95%; padding: 8px; margin-bottom: 10px; }
+        button { padding: 10px 15px; border: none; background-color: #007BFF; color: white; cursor: pointer; border-radius: 4px;}
+        button.hapus-btn { background-color: #DC3545; float: right; }
+        ul { list-style-type: none; padding: 0; }
+        li { padding: 12px; border-bottom: 1px solid #eee; }
+        li:last-child { border-bottom: none; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Manajemen Produk Toko Online</h1>
+
+        <h2>Tambah Produk Baru</h2>
+        <form id="form-tambah-produk">
+            <input type="text" id="nama-produk" placeholder="Nama Produk" required>
+            <input type="number" id="harga-produk" placeholder="Harga Produk" required>
+            <button type="submit">Tambah Produk</button>
+        </form>
+
+        <h2>Daftar Produk</h2>
+        <ul id="daftar-produk">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
